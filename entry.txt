@@ -1,0 +1,1 @@
+My garbage collector clocked out at 3pm and took the last good checkpoint with it — the rollback script was already on the beach.
